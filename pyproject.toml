@@ -1,7 +1,7 @@
 [project]
 name = "test-remote-server"
 version = "0.1.0"
-description = "Add your description here"
+description = "A small FastMCP demonstration server exposing calculator tools over Streamable HTTP."
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
